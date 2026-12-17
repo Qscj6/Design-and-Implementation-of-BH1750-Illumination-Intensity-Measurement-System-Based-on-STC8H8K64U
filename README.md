@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
 
 > **重庆工商大学 · 人工智能学院 · 2024 级自动化 1 班 · 课程设计结题开源仓库**  
-> 本仓库完整开源**硬件原理图 / 2 层 1 μinch 沉金 PCB 制造文件（Gerber / ODB++ / BOM / 坐标 / 3D STEP）、STC8H8K64U C51 单片机固件源码与 HEX 镜像、50 页课程设计大论文、69 页 PCB 设计实验报告合订版、分次实验报告（1–8）、答辩 PPT 及实物演示视频**。
+> 本仓库完整开源**硬件原理图 / 2 层 1 μinch 沉金 PCB 制造文件（Gerber / ODB++ / BOM / 坐标 / 3D STEP）、STC8H8K64U C51 单片机固件源码与 HEX 镜像、50 页课程设计大论文、68 页 PCB 设计实验报告合订版、分次实验报告（1–8）、答辩 PPT 及实物演示视频**。
 
 </div>
 
@@ -151,7 +151,7 @@ LUX:00142,LIM:00800,ALM:0\r\n
 │   └── 3d_model/                      # 整板 3D STEP 模型与渲染预览图
 ├── docs/                              # 全套课程设计文档与高质量展示图
 │   ├── thesis/                        # 课程设计大论文（50 页 A4，含目录、文献上角标、拟合分析与源码）
-│   ├── pcb_lab_reports/               # PCB 设计实验报告合订版（69 页）及分次实验报告（1–8）
+│   ├── pcb_lab_reports/               # PCB 设计实验报告合订版（68 页）及分次实验报告（1–8）
 │   ├── presentation/                  # 12 页结题答辩 PPTX 与 4 分钟逐字稿 + 19 题应答清单
 │   ├── guides/                        # V3.1 沉金板焊接工艺与分段验收总计划
 │   └── images/                        # 仓库 README 引用高清实拍图、仿真图与实测图
@@ -161,7 +161,7 @@ LUX:00142,LIM:00800,ALM:0\r\n
 
 * 📘 **在线/下载查阅文档**：
   * [课程设计大论文 PDF（50 页）](docs/thesis/基于STC8H8K64U的BH1750光照强度测量系统设计与实现%28课程设计大论文%29.pdf)
-  * [PCB 设计实验报告合订版 PDF（69 页）](docs/pcb_lab_reports/崔景洋_2024413245_PCB设计实验报告%28合订版%29.pdf)
+  * [PCB 设计实验报告合订版 PDF（68 页）](docs/pcb_lab_reports/崔景洋_2024413245_PCB设计实验报告%28合订版%29.pdf)
   * [结题答辩 PPTX（12 页）](docs/presentation/基于STC8H8K64U与BH1750的光照强度测量系统设计与实现%28答辩PPT%29.pptx)
   * [答辩自述逐字稿与高频提问应答清单](docs/presentation/答辩自述逐字稿与高频提问应答清单.md)
   * [嘉立创 Gerber 生产压缩包](hardware/manufacturing/Gerber_PCB1.zip) | [BOM 物料清单](hardware/manufacturing/BOM_P1_PCB1.xlsx) | [3D STEP 模型](hardware/3d_model/3D_PCB1_V3.1.step)

@@ -1,0 +1,18 @@
+{
+  "configurations": [
+    {
+      "name": "STC8H8K64U (SDCC)",
+      "includePath": [
+        "${workspaceFolder}/src",
+        "C:/Program Files/SDCC/include",
+        "C:/Program Files/SDCC/include/mcs51"
+      ],
+      "defines": [
+        "__SDCC=1"
+      ],
+      "cStandard": "c11",
+      "intelliSenseMode": "gcc-x86"
+    }
+  ],
+  "version": 4
+}

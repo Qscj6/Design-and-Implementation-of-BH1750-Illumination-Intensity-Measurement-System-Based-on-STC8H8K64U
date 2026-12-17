@@ -1,0 +1,39 @@
+# SDCC / Keil C51 intermediate build outputs (keep final HEX image)
+*.asm
+*.ihx
+*.lk
+*.lst
+*.map
+*.mem
+*.rel
+*.rst
+*.sym
+*.cdb
+*.omf
+*.obj
+*.m51
+*.lnp
+*.plg
+*.uvopt
+*.uvguix.*
+Listings/
+Objects/
+!firmware/build/bh1750_light_meter.hex
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+~$*.doc
+~$*.xls
+~$*.ppt
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+__pycache__/
+*.py[cod]

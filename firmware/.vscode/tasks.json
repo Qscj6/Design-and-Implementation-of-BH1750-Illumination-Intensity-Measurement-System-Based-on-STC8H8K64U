@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build HEX (SDCC 一键编译固件)",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-Command",
+        "$sdcc = if (Get-Command sdcc -ErrorAction SilentlyContinue) { 'sdcc' } else { 'C:\\Program Files\\SDCC\\bin\\sdcc.exe' }; $packihx = if (Get-Command packihx -ErrorAction SilentlyContinue) { 'packihx' } else { 'C:\\Program Files\\SDCC\\bin\\packihx.exe' }; New-Item -ItemType Directory -Force -Path '${workspaceFolder}/build' | Out-Null; & $sdcc -mmcs51 --model-small --out-fmt-ihx '${workspaceFolder}/src/main.c' -o '${workspaceFolder}/build/bh1750_light_meter.ihx'; cmd /c \"`\"$packihx`\" `\"${workspaceFolder}/build/bh1750_light_meter.ihx`\" > `\"${workspaceFolder}/build/bh1750_light_meter.hex`\"\"; Get-ChildItem '${workspaceFolder}/build' -Exclude '*.hex' | Remove-Item -Force; Write-Host '✅ 编译成功！固件已输出至: build/bh1750_light_meter.hex' -ForegroundColor Green"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
